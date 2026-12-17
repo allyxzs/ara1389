@@ -1,0 +1,54 @@
+{
+  "elements": [
+    {
+      "name": "Arched arcade",
+      "origin": "colonial square",
+      "material": "brick",
+      "scale": 9,
+      "difficulty": 7,
+      "appeal": 92,
+      "unitCost": 420,
+      "units": 6
+    },
+    {
+      "name": "Tile roof pitch",
+      "origin": "old town houses",
+      "material": "clay tile",
+      "scale": 7,
+      "difficulty": 5,
+      "appeal": 84,
+      "unitCost": 260,
+      "units": 8
+    },
+    {
+      "name": "Stone fountain",
+      "origin": "market square",
+      "material": "stone",
+      "scale": 6,
+      "difficulty": 8,
+      "appeal": 88,
+      "unitCost": 900,
+      "units": 1
+    },
+    {
+      "name": "Iron balcony",
+      "origin": "19th c. facades",
+      "material": "iron",
+      "scale": 4,
+      "difficulty": 6,
+      "appeal": 76,
+      "unitCost": 310,
+      "units": 4
+    },
+    {
+      "name": "Cobblestone path",
+      "origin": "historic lanes",
+      "material": "stone",
+      "scale": 5,
+      "difficulty": 4,
+      "appeal": 70,
+      "unitCost": 140,
+      "units": 10
+    }
+  ]
+}
